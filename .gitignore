@@ -1,0 +1,16 @@
+# Visual Studio 编辑器缓存
+.vs/
+# VSCode 配置
+.vscode/
+# .NET 编译产物
+bin/
+obj/
+# 日志/临时文件
+*.log
+*.tmp
+# 中文命名的无用文件（比如你这里的"\345\256\236..."txt）
+*.txt
+# 其他常见忽略项
+*.suo
+*.user
+*.cache

@@ -1,0 +1,9 @@
+{
+  "ApiKey": "",
+  "ApiSecret": "",
+  "CheckInterval": 5,
+  "EnableLogging": true,
+  "LogLevel": "Info",
+  "TokenSettings": [],
+  "RuleSettings": []
+}

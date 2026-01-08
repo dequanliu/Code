@@ -1,0 +1,195 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Administrator\\Desktop\\C#\\WebApi\\GateAutoSell\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2401635E-556C-4287-8C7C-DFB9F802F525}|GateAutoSell\\GateAutoSell.csproj|c:\\users\\administrator\\desktop\\c#\\webapi\\gateautosell\\gateautosell\\tokenmonitor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2401635E-556C-4287-8C7C-DFB9F802F525}|GateAutoSell\\GateAutoSell.csproj|solutionrelative:gateautosell\\tokenmonitor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2401635E-556C-4287-8C7C-DFB9F802F525}|GateAutoSell\\GateAutoSell.csproj|c:\\users\\administrator\\desktop\\c#\\webapi\\gateautosell\\gateautosell\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2401635E-556C-4287-8C7C-DFB9F802F525}|GateAutoSell\\GateAutoSell.csproj|solutionrelative:gateautosell\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2401635E-556C-4287-8C7C-DFB9F802F525}|GateAutoSell\\GateAutoSell.csproj|c:\\users\\administrator\\desktop\\c#\\webapi\\gateautosell\\gateautosell\\configmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2401635E-556C-4287-8C7C-DFB9F802F525}|GateAutoSell\\GateAutoSell.csproj|solutionrelative:gateautosell\\configmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2401635E-556C-4287-8C7C-DFB9F802F525}|GateAutoSell\\GateAutoSell.csproj|c:\\users\\administrator\\desktop\\c#\\webapi\\gateautosell\\gateautosell\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{2401635E-556C-4287-8C7C-DFB9F802F525}|GateAutoSell\\GateAutoSell.csproj|solutionrelative:gateautosell\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2401635E-556C-4287-8C7C-DFB9F802F525}|GateAutoSell\\GateAutoSell.csproj|c:\\users\\administrator\\desktop\\c#\\webapi\\gateautosell\\gateautosell\\appsetting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2401635E-556C-4287-8C7C-DFB9F802F525}|GateAutoSell\\GateAutoSell.csproj|solutionrelative:gateautosell\\appsetting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2401635E-556C-4287-8C7C-DFB9F802F525}|GateAutoSell\\GateAutoSell.csproj|c:\\users\\administrator\\desktop\\c#\\webapi\\gateautosell\\gateautosell\\tokensetting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2401635E-556C-4287-8C7C-DFB9F802F525}|GateAutoSell\\GateAutoSell.csproj|solutionrelative:gateautosell\\tokensetting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2401635E-556C-4287-8C7C-DFB9F802F525}|GateAutoSell\\GateAutoSell.csproj|c:\\users\\administrator\\desktop\\c#\\webapi\\gateautosell\\gateautosell\\accountbalance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2401635E-556C-4287-8C7C-DFB9F802F525}|GateAutoSell\\GateAutoSell.csproj|solutionrelative:gateautosell\\accountbalance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2401635E-556C-4287-8C7C-DFB9F802F525}|GateAutoSell\\GateAutoSell.csproj|c:\\users\\administrator\\desktop\\c#\\webapi\\gateautosell\\gateautosell\\orderbookresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2401635E-556C-4287-8C7C-DFB9F802F525}|GateAutoSell\\GateAutoSell.csproj|solutionrelative:gateautosell\\orderbookresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2401635E-556C-4287-8C7C-DFB9F802F525}|GateAutoSell\\GateAutoSell.csproj|c:\\users\\administrator\\desktop\\c#\\webapi\\gateautosell\\gateautosell\\rulesetting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2401635E-556C-4287-8C7C-DFB9F802F525}|GateAutoSell\\GateAutoSell.csproj|solutionrelative:gateautosell\\rulesetting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\C#\\WebApi\\GateAutoSell\\GateAutoSell\\Program.cs",
+              "RelativeDocumentMoniker": "GateAutoSell\\Program.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\C#\\WebApi\\GateAutoSell\\GateAutoSell\\Program.cs",
+              "RelativeToolTip": "GateAutoSell\\Program.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAQwFwAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T14:25:32.618Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TokenMonitor.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\C#\\WebApi\\GateAutoSell\\GateAutoSell\\TokenMonitor.cs",
+              "RelativeDocumentMoniker": "GateAutoSell\\TokenMonitor.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\C#\\WebApi\\GateAutoSell\\GateAutoSell\\TokenMonitor.cs",
+              "RelativeToolTip": "GateAutoSell\\TokenMonitor.cs",
+              "ViewState": "AgIAANgAAAAAAAAAAAAkwAABAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T14:23:38.514Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "RuleSetting.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\C#\\WebApi\\GateAutoSell\\GateAutoSell\\RuleSetting.cs",
+              "RelativeDocumentMoniker": "GateAutoSell\\RuleSetting.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\C#\\WebApi\\GateAutoSell\\GateAutoSell\\RuleSetting.cs",
+              "RelativeToolTip": "GateAutoSell\\RuleSetting.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAADwvwkAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T14:09:18.904Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TokenSetting.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\C#\\WebApi\\GateAutoSell\\GateAutoSell\\TokenSetting.cs",
+              "RelativeDocumentMoniker": "GateAutoSell\\TokenSetting.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\C#\\WebApi\\GateAutoSell\\GateAutoSell\\TokenSetting.cs",
+              "RelativeToolTip": "GateAutoSell\\TokenSetting.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwkAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T14:08:28.237Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AppSetting.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\C#\\WebApi\\GateAutoSell\\GateAutoSell\\AppSetting.cs",
+              "RelativeDocumentMoniker": "GateAutoSell\\AppSetting.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\C#\\WebApi\\GateAutoSell\\GateAutoSell\\AppSetting.cs",
+              "RelativeToolTip": "GateAutoSell\\AppSetting.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAAwHMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T13:51:51.058Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\C#\\WebApi\\GateAutoSell\\GateAutoSell\\App.config",
+              "RelativeDocumentMoniker": "GateAutoSell\\App.config",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\C#\\WebApi\\GateAutoSell\\GateAutoSell\\App.config",
+              "RelativeToolTip": "GateAutoSell\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADUAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-01-07T13:28:59.08Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AccountBalance.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\C#\\WebApi\\GateAutoSell\\GateAutoSell\\AccountBalance.cs",
+              "RelativeDocumentMoniker": "GateAutoSell\\AccountBalance.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\C#\\WebApi\\GateAutoSell\\GateAutoSell\\AccountBalance.cs",
+              "RelativeToolTip": "GateAutoSell\\AccountBalance.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwgAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T13:26:38.867Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "OrderBookResponse.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\C#\\WebApi\\GateAutoSell\\GateAutoSell\\OrderBookResponse.cs",
+              "RelativeDocumentMoniker": "GateAutoSell\\OrderBookResponse.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\C#\\WebApi\\GateAutoSell\\GateAutoSell\\OrderBookResponse.cs",
+              "RelativeToolTip": "GateAutoSell\\OrderBookResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwgAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T13:25:33.632Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ConfigManager.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\C#\\WebApi\\GateAutoSell\\GateAutoSell\\ConfigManager.cs",
+              "RelativeDocumentMoniker": "GateAutoSell\\ConfigManager.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\C#\\WebApi\\GateAutoSell\\GateAutoSell\\ConfigManager.cs",
+              "RelativeToolTip": "GateAutoSell\\ConfigManager.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAAwEcAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T13:13:58.909Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 143,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
